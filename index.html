@@ -1,0 +1,1083 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Darshan &amp; Vidhi · Wedding Invitation</title>
+  <meta
+    name="description"
+    content="You are invited to the wedding of Darshan & Vidhi, 11 February 2027, Kino Cottage, JP Road, Mumbai."
+  />
+  <meta property="og:title" content="Darshan & Vidhi · Wedding Invitation" />
+  <meta property="og:description" content="Join us for the celebrations, 10–12 February 2027, Mumbai." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Great+Vibes&family=Lora:ital,wght@0,400;0,500;1,400&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="intro-locked">
+  <!-- Floating Rose Petals Canvas -->
+  <canvas id="petalsCanvas" aria-hidden="true"></canvas>
+
+  <!-- Subtle Floating Scroll Progress Bar -->
+  <div class="top-gold-progress" aria-hidden="true">
+    <div class="top-gold-progress__bar" id="scrollProgressBar"></div>
+  </div>
+
+  <!-- Floating Our Song Button (links to the couple's song from reference site) -->
+  <a
+    href="https://youtu.be/slU0-NpYblY?si=U55nnk5i33j8NBTi"
+    target="_blank"
+    rel="noopener noreferrer"
+    class="song-fab"
+    aria-label="Listen to Darshan & Vidhi's song"
+  >
+    <span aria-hidden="true">♪</span>
+    <span class="song-fab__label">Our Song</span>
+  </a>
+
+  <!-- =========================================================
+       SECTION 1: PEACOCK GATE INTRO (Full-screen Interactive Doors)
+       ========================================================= -->
+  <section id="peacockGateIntro" class="peacock-gate" aria-label="Wedding Invitation Gateway">
+    <div class="peacock-gate__scene" id="peacockGateScene">
+      <div class="peacock-gate__light" id="peacockGateLight"></div>
+
+      <div class="peacock-gate__stage">
+        <img
+          src="assets/peacock-gate.jpg"
+          alt="Royal Peacock Mosaic Archway"
+          class="peacock-gate__backdrop"
+        />
+
+        <!-- Interactive 3D Double Wooden Doors aligned inside the central arch -->
+        <div class="door-arch-portal" aria-hidden="true">
+          <div class="door-inner-glow"></div>
+          <div class="door-leaf door-leaf--left" id="doorLeft">
+            <div class="door-panel door-panel--top"></div>
+            <div class="door-panel door-panel--mid"></div>
+            <div class="door-panel door-panel--bot"></div>
+            <span class="door-knocker"></span>
+          </div>
+          <div class="door-leaf door-leaf--right" id="doorRight">
+            <div class="door-panel door-panel--top"></div>
+            <div class="door-panel door-panel--mid"></div>
+            <div class="door-panel door-panel--bot"></div>
+            <span class="door-knocker"></span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Gold Seal Tap-to-Open Button -->
+      <div class="peacock-gate__overlay" id="peacockGateOverlay">
+        <button
+          type="button"
+          class="seal-button"
+          id="openGateBtn"
+          aria-label="Tap to open the invitation"
+        >
+          <span class="seal-button__ring"></span>
+          <span class="seal-button__disc">
+            <svg viewBox="0 0 24 24" class="seal-button__icon" fill="none" stroke="currentColor" stroke-width="1.6">
+              <path d="M12 3c-2.5 2.6-4 5.4-4 8a4 4 0 1 0 8 0c0-2.6-1.5-5.4-4-8Z" />
+              <path d="M12 19v2M7 13c-2.2 0-3.8-1-4.5-2.5 1.8-.3 3.4.3 4.5 1.5M17 13c2.2 0 3.8-1 4.5-2.5-1.8-.3-3.4.3-4.5 1.5" />
+            </svg>
+          </span>
+          <span class="seal-button__label">TAP TO OPEN</span>
+        </button>
+
+        <div class="peacock-gate__titles">
+          <p class="peacock-gate__eyebrow">THE WEDDING OF</p>
+          <h1 class="peacock-gate__couple">Darshan &amp; Vidhi</h1>
+        </div>
+      </div>
+    </div>
+
+    <div class="golden-bloom" id="goldenBloom" aria-hidden="true"></div>
+  </section>
+
+  <!-- =========================================================
+       MAIN SCROLLABLE INVITATION
+       ========================================================= -->
+  <main id="invitationMain" class="invitation-main">
+    <!-- Persistent Slowly Rotating Blue Floral Mandalas -->
+    <div class="ambient-mandalas" id="ambientMandalas" aria-hidden="true">
+      <div class="ambient-mandala ambient-mandala--left">
+        <img src="assets/mandala-blue.png" alt="" />
+      </div>
+      <div class="ambient-mandala ambient-mandala--right">
+        <img src="assets/mandala-blue.png" alt="" />
+      </div>
+    </div>
+
+    <!-- =======================================================
+         SECTION 2: HERO SECTION (Sunset Palace + Wide Portal Facade)
+         ======================================================= -->
+    <section id="hero" class="hero">
+      <div class="hero__sunset-stage">
+        <div class="hero__sun-orb" aria-hidden="true"></div>
+        <img
+          src="assets/hero-palace.jpg"
+          alt="Sunset Rajasthani Palace"
+          class="hero__palace-art"
+          id="heroPalaceArt"
+        />
+        <div class="hero__titles" id="heroTitles">
+          <p class="hero__shloka">॥ Shree Ganeshaya Namah ॥</p>
+          <p class="hero__shubh script-font">Shubh Vivah</p>
+          <h2 class="hero__name display-font">DARSHAN</h2>
+          <p class="hero__amp script-font">&amp;</p>
+          <h2 class="hero__name display-font">VIDHI</h2>
+        </div>
+      </div>
+
+      <div class="hero__portal-facade">
+        <img
+          src="assets/palace-facade.jpg"
+          alt="Jaipur Palace Archway Facade"
+          class="hero__facade-img"
+        />
+        <div class="hero__facade-fade" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <!-- =======================================================
+         SECTION 3: CURTAIN DATE REVEAL (Saffron & Gold Window Frame)
+         ======================================================= -->
+    <section id="dateReveal" class="section date-reveal reveal-on-scroll">
+      <div class="curtain-window" id="curtainWindow">
+        <svg class="curtain-window__svg" viewBox="0 0 560 280" aria-hidden="true">
+          <rect x="0" y="0" width="560" height="122" rx="8" fill="#E87222" />
+          <rect x="0" y="122" width="560" height="158" rx="8" fill="#E6BE1F" />
+          <rect x="8" y="8" width="544" height="264" rx="5" fill="none" stroke="#FFF4D6" stroke-width="2" stroke-opacity="0.7" />
+          <rect x="14" y="14" width="532" height="252" rx="4" fill="none" stroke="#C59017" stroke-width="1.5" />
+          <g fill="#B67910" opacity="0.6">
+            <circle cx="56" cy="252" r="3" /><circle cx="78" cy="252" r="3" /><circle cx="100" cy="252" r="3" />
+            <circle cx="122" cy="252" r="3" /><circle cx="144" cy="252" r="3" /><circle cx="166" cy="252" r="3" />
+            <circle cx="188" cy="252" r="3" /><circle cx="210" cy="252" r="3" /><circle cx="232" cy="252" r="3" />
+            <circle cx="254" cy="252" r="3" /><circle cx="276" cy="252" r="3" /><circle cx="298" cy="252" r="3" />
+            <circle cx="320" cy="252" r="3" /><circle cx="342" cy="252" r="3" /><circle cx="364" cy="252" r="3" />
+            <circle cx="386" cy="252" r="3" /><circle cx="408" cy="252" r="3" /><circle cx="430" cy="252" r="3" />
+            <circle cx="452" cy="252" r="3" /><circle cx="474" cy="252" r="3" /><circle cx="496" cy="252" r="3" />
+          </g>
+          <g transform="translate(46,48)">
+            <ellipse cx="0" cy="-10" rx="6" ry="12" fill="#F27FA8" />
+            <ellipse cx="-10" cy="-4" rx="5.5" ry="11" transform="rotate(-38 -10 -4)" fill="#E95E93" />
+            <ellipse cx="10" cy="-4" rx="5.5" ry="11" transform="rotate(38 10 -4)" fill="#E95E93" />
+            <ellipse cx="-17" cy="4" rx="5" ry="9.5" transform="rotate(-64 -17 4)" fill="#DC4480" />
+            <ellipse cx="17" cy="4" rx="5" ry="9.5" transform="rotate(64 17 4)" fill="#DC4480" />
+            <path d="M-18,12 Q0,18 18,12" stroke="#1E8B4D" stroke-width="3" fill="none" stroke-linecap="round" />
+            <circle cx="0" cy="5" r="3.5" fill="#F9D55C" />
+          </g>
+          <g transform="translate(514,48)">
+            <ellipse cx="0" cy="-10" rx="6" ry="12" fill="#F27FA8" />
+            <ellipse cx="-10" cy="-4" rx="5.5" ry="11" transform="rotate(-38 -10 -4)" fill="#E95E93" />
+            <ellipse cx="10" cy="-4" rx="5.5" ry="11" transform="rotate(38 10 -4)" fill="#E95E93" />
+            <ellipse cx="-17" cy="4" rx="5" ry="9.5" transform="rotate(-64 -17 4)" fill="#DC4480" />
+            <ellipse cx="17" cy="4" rx="5" ry="9.5" transform="rotate(64 17 4)" fill="#DC4480" />
+            <path d="M-18,12 Q0,18 18,12" stroke="#1E8B4D" stroke-width="3" fill="none" stroke-linecap="round" />
+            <circle cx="0" cy="5" r="3.5" fill="#F9D55C" />
+          </g>
+          <circle cx="280" cy="24" r="4" fill="#FFF4D6" />
+          <circle cx="268" cy="27" r="2.2" fill="#FFF4D6" />
+          <circle cx="292" cy="27" r="2.2" fill="#FFF4D6" />
+          <path
+            d="M52,238 L52,118 Q64,84 96,76 Q116,52 152,58 Q182,36 220,46 Q254,28 280,38 Q306,28 340,46 Q378,36 408,58 Q444,52 464,76 Q496,84 508,118 L508,238 Z"
+            fill="#5D0D0D"
+            stroke="#FFF4D6"
+            stroke-width="3.5"
+          />
+          <path
+            d="M58,234 L58,120 Q69,89 99,82 Q119,59 153,65 Q183,44 220,53 Q253,36 280,45 Q307,36 340,53 Q377,44 407,65 Q441,59 461,82 Q491,89 502,120 L502,234 Z"
+            fill="none"
+            stroke="#D9B24C"
+            stroke-width="1.2"
+          />
+        </svg>
+
+        <div class="curtain-window__interior">
+          <div class="curtain-window__content">
+            <p class="curtain-window__date display-font">THURSDAY, 11</p>
+            <p class="curtain-window__date display-font">FEBRUARY 2027</p>
+            <p class="curtain-window__venue">KINO COTTAGE, JP ROAD, MUMBAI</p>
+          </div>
+          <div class="curtain curtain--left" aria-hidden="true"></div>
+          <div class="curtain curtain--right" aria-hidden="true"></div>
+        </div>
+      </div>
+
+      <a href="#welcome" class="scroll-hint" aria-label="Scroll to welcome section">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6">
+          <path d="M6 9l6 6 6-6" />
+        </svg>
+      </a>
+    </section>
+
+    <!-- =======================================================
+         SECTION 4: WELCOME & COUNTDOWN (Exact Reference Mughal Arch Cards)
+         ======================================================= -->
+    <section id="welcome" class="section welcome reveal-on-scroll">
+      <div class="center-mandala" aria-hidden="true">
+        <img src="assets/mandala-blue.png" alt="" />
+      </div>
+
+      <p class="welcome__script script-font">Together with their families</p>
+      <p class="welcome__invite">request the honour of your presence at the celebration of their wedding</p>
+
+      <div class="ornament-divider" aria-hidden="true">
+        <span class="ornament-divider__line"></span>
+        <span class="ornament-divider__gem"></span>
+        <span class="ornament-divider__line"></span>
+      </div>
+
+      <p class="countdown-heading script-font">Counting the moments</p>
+
+      <!-- 4 Reference-Matched Scalloped Mughal-Arch Countdown Cards -->
+      <div class="countdown-grid" id="countdownGrid" role="timer" aria-live="polite">
+        <!-- DAYS: Saffron Orange Top + Yellow Bottom + Pink Lotus -->
+        <div class="cd-arch" data-unit="days">
+          <svg class="cd-arch__svg" viewBox="0 0 200 264" aria-hidden="true">
+            <defs>
+              <clipPath id="cdClipDays">
+                <path d="M6,258 L6,88 Q6,14 100,8 Q194,14 194,88 L194,258 Z" />
+              </clipPath>
+              <radialGradient id="cdWellDays" cx="50%" cy="46%" r="60%">
+                <stop offset="0%" stop-color="#871818" />
+                <stop offset="68%" stop-color="#5a0a0a" />
+                <stop offset="100%" stop-color="#300404" />
+              </radialGradient>
+            </defs>
+            <!-- Curved Arch Outer Card -->
+            <path d="M6,258 L6,88 Q6,14 100,8 Q194,14 194,88 L194,258 Z" fill="#E5C235" />
+            <rect x="6" y="6" width="188" height="106" fill="#E3742B" clip-path="url(#cdClipDays)" />
+            <!-- Fine outer ivory outline -->
+            <path d="M13,251 L13,90 Q13,22 100,16 Q187,22 187,90 L187,251 Z" fill="none" stroke="#FFF4D2" stroke-width="1.4" stroke-opacity="0.72" />
+            <!-- Decorative dotted arc & side vertical beads -->
+            <path d="M27,98 C30,66 64,41 100,41 C136,41 170,66 173,98" fill="none" stroke="#FFF4D2" stroke-width="2" stroke-dasharray="1.5 6" stroke-linecap="round" opacity="0.88" />
+            <line x1="21" y1="118" x2="21" y2="202" stroke="#FFF4D2" stroke-width="2.2" stroke-dasharray="1 8" stroke-linecap="round" opacity="0.85" />
+            <line x1="179" y1="118" x2="179" y2="202" stroke="#FFF4D2" stroke-width="2.2" stroke-dasharray="1 8" stroke-linecap="round" opacity="0.85" />
+            <!-- 7-lobe Cusped Mughal Arch Inner Well -->
+            <path d="M31,202 L31,105 C31,95 40,92 43,88 C42,76 55,70 63,72 C66,60 80,56 88,61 C91,51 100,47 100,45 C100,47 109,51 112,61 C120,56 134,60 137,72 C145,70 158,76 157,88 C160,92 169,95 169,105 L169,202 Z" fill="url(#cdWellDays)" stroke="#FFF4D2" stroke-width="2.6" />
+            <!-- Pink Crown Lotus -->
+            <g transform="translate(100,36)">
+              <path d="M-11,5 Q-14,-4 -6,-7 Q-3,-1 0,6 Z" fill="#E15A87" />
+              <path d="M11,5 Q14,-4 6,-7 Q3,-1 0,6 Z" fill="#E15A87" />
+              <path d="M-6,4 Q-6,-9 0,-14 Q6,-9 6,4 Z" fill="#F493B5" />
+              <path d="M-13,6 Q0,11 13,6" fill="none" stroke="#FFF4D2" stroke-width="1.2" opacity="0.9" />
+            </g>
+            <!-- Lower Label Box -->
+            <rect x="20" y="212" width="160" height="32" fill="none" stroke="#FFF4D2" stroke-width="1.2" stroke-opacity="0.72" />
+            <rect x="29" y="225" width="5" height="5" fill="none" stroke="#FFF4D2" stroke-width="1.3" transform="rotate(45 31.5 227.5)" opacity="0.9" />
+            <rect x="166" y="225" width="5" height="5" fill="none" stroke="#FFF4D2" stroke-width="1.3" transform="rotate(45 168.5 227.5)" opacity="0.9" />
+            <text x="100" y="233" text-anchor="middle" fill="#FFF7E2" font-family="Cinzel, Georgia, serif" font-size="14" font-weight="600" letter-spacing="2.8">DAYS</text>
+          </svg>
+          <span class="cd-arch__num display-font" id="cdDays">00</span>
+        </div>
+
+        <!-- HOURS: Royal Blue Top + Yellow Bottom + Pink Lotus -->
+        <div class="cd-arch" data-unit="hours">
+          <svg class="cd-arch__svg" viewBox="0 0 200 264" aria-hidden="true">
+            <defs>
+              <clipPath id="cdClipHours">
+                <path d="M6,258 L6,88 Q6,14 100,8 Q194,14 194,88 L194,258 Z" />
+              </clipPath>
+              <radialGradient id="cdWellHours" cx="50%" cy="46%" r="60%">
+                <stop offset="0%" stop-color="#871818" />
+                <stop offset="68%" stop-color="#5a0a0a" />
+                <stop offset="100%" stop-color="#300404" />
+              </radialGradient>
+            </defs>
+            <path d="M6,258 L6,88 Q6,14 100,8 Q194,14 194,88 L194,258 Z" fill="#E5C235" />
+            <rect x="6" y="6" width="188" height="106" fill="#1F63B6" clip-path="url(#cdClipHours)" />
+            <path d="M13,251 L13,90 Q13,22 100,16 Q187,22 187,90 L187,251 Z" fill="none" stroke="#FFF4D2" stroke-width="1.4" stroke-opacity="0.72" />
+            <path d="M27,98 C30,66 64,41 100,41 C136,41 170,66 173,98" fill="none" stroke="#FFF4D2" stroke-width="2" stroke-dasharray="1.5 6" stroke-linecap="round" opacity="0.88" />
+            <line x1="21" y1="118" x2="21" y2="202" stroke="#FFF4D2" stroke-width="2.2" stroke-dasharray="1 8" stroke-linecap="round" opacity="0.85" />
+            <line x1="179" y1="118" x2="179" y2="202" stroke="#FFF4D2" stroke-width="2.2" stroke-dasharray="1 8" stroke-linecap="round" opacity="0.85" />
+            <path d="M31,202 L31,105 C31,95 40,92 43,88 C42,76 55,70 63,72 C66,60 80,56 88,61 C91,51 100,47 100,45 C100,47 109,51 112,61 C120,56 134,60 137,72 C145,70 158,76 157,88 C160,92 169,95 169,105 L169,202 Z" fill="url(#cdWellHours)" stroke="#FFF4D2" stroke-width="2.6" />
+            <!-- Pink Crown Lotus -->
+            <g transform="translate(100,36)">
+              <path d="M-11,5 Q-14,-4 -6,-7 Q-3,-1 0,6 Z" fill="#E15A87" />
+              <path d="M11,5 Q14,-4 6,-7 Q3,-1 0,6 Z" fill="#E15A87" />
+              <path d="M-6,4 Q-6,-9 0,-14 Q6,-9 6,4 Z" fill="#F493B5" />
+              <path d="M-13,6 Q0,11 13,6" fill="none" stroke="#FFF4D2" stroke-width="1.2" opacity="0.9" />
+            </g>
+            <rect x="20" y="212" width="160" height="32" fill="none" stroke="#FFF4D2" stroke-width="1.2" stroke-opacity="0.72" />
+            <rect x="29" y="225" width="5" height="5" fill="none" stroke="#FFF4D2" stroke-width="1.3" transform="rotate(45 31.5 227.5)" opacity="0.9" />
+            <rect x="166" y="225" width="5" height="5" fill="none" stroke="#FFF4D2" stroke-width="1.3" transform="rotate(45 168.5 227.5)" opacity="0.9" />
+            <text x="100" y="233" text-anchor="middle" fill="#FFF7E2" font-family="Cinzel, Georgia, serif" font-size="14" font-weight="600" letter-spacing="2.4">HOURS</text>
+          </svg>
+          <span class="cd-arch__num display-font" id="cdHours">00</span>
+        </div>
+
+        <!-- MINUTES: Saffron-Amber Top + Rose-Magenta Bottom + Sky Blue Lotus -->
+        <div class="cd-arch" data-unit="minutes">
+          <svg class="cd-arch__svg" viewBox="0 0 200 264" aria-hidden="true">
+            <defs>
+              <clipPath id="cdClipMin">
+                <path d="M6,258 L6,88 Q6,14 100,8 Q194,14 194,88 L194,258 Z" />
+              </clipPath>
+              <radialGradient id="cdWellMin" cx="50%" cy="46%" r="60%">
+                <stop offset="0%" stop-color="#871818" />
+                <stop offset="68%" stop-color="#5a0a0a" />
+                <stop offset="100%" stop-color="#300404" />
+              </radialGradient>
+            </defs>
+            <path d="M6,258 L6,88 Q6,14 100,8 Q194,14 194,88 L194,258 Z" fill="#CE316C" />
+            <rect x="6" y="6" width="188" height="106" fill="#E37F2C" clip-path="url(#cdClipMin)" />
+            <path d="M13,251 L13,90 Q13,22 100,16 Q187,22 187,90 L187,251 Z" fill="none" stroke="#FFF4D2" stroke-width="1.4" stroke-opacity="0.72" />
+            <path d="M27,98 C30,66 64,41 100,41 C136,41 170,66 173,98" fill="none" stroke="#FFF4D2" stroke-width="2" stroke-dasharray="1.5 6" stroke-linecap="round" opacity="0.88" />
+            <line x1="21" y1="118" x2="21" y2="202" stroke="#FFF4D2" stroke-width="2.2" stroke-dasharray="1 8" stroke-linecap="round" opacity="0.85" />
+            <line x1="179" y1="118" x2="179" y2="202" stroke="#FFF4D2" stroke-width="2.2" stroke-dasharray="1 8" stroke-linecap="round" opacity="0.85" />
+            <path d="M31,202 L31,105 C31,95 40,92 43,88 C42,76 55,70 63,72 C66,60 80,56 88,61 C91,51 100,47 100,45 C100,47 109,51 112,61 C120,56 134,60 137,72 C145,70 158,76 157,88 C160,92 169,95 169,105 L169,202 Z" fill="url(#cdWellMin)" stroke="#FFF4D2" stroke-width="2.6" />
+            <!-- Sky Blue / Turquoise Crown Lotus -->
+            <g transform="translate(100,36)">
+              <path d="M-11,5 Q-14,-4 -6,-7 Q-3,-1 0,6 Z" fill="#2A8CC8" />
+              <path d="M11,5 Q14,-4 6,-7 Q3,-1 0,6 Z" fill="#2A8CC8" />
+              <path d="M-6,4 Q-6,-9 0,-14 Q6,-9 6,4 Z" fill="#6ECDF0" />
+              <path d="M-13,6 Q0,11 13,6" fill="none" stroke="#FFF4D2" stroke-width="1.2" opacity="0.9" />
+            </g>
+            <rect x="20" y="212" width="160" height="32" fill="none" stroke="#FFF4D2" stroke-width="1.2" stroke-opacity="0.72" />
+            <rect x="29" y="225" width="5" height="5" fill="none" stroke="#FFF4D2" stroke-width="1.3" transform="rotate(45 31.5 227.5)" opacity="0.9" />
+            <rect x="166" y="225" width="5" height="5" fill="none" stroke="#FFF4D2" stroke-width="1.3" transform="rotate(45 168.5 227.5)" opacity="0.9" />
+            <text x="100" y="233" text-anchor="middle" fill="#FFF7E2" font-family="Cinzel, Georgia, serif" font-size="13.5" font-weight="600" letter-spacing="1.8">MINUTES</text>
+          </svg>
+          <span class="cd-arch__num display-font" id="cdMinutes">00</span>
+        </div>
+
+        <!-- SECONDS: Royal Blue Top + Terracotta-Red Bottom + Yellow Lotus -->
+        <div class="cd-arch" data-unit="seconds">
+          <svg class="cd-arch__svg" viewBox="0 0 200 264" aria-hidden="true">
+            <defs>
+              <clipPath id="cdClipSec">
+                <path d="M6,258 L6,88 Q6,14 100,8 Q194,14 194,88 L194,258 Z" />
+              </clipPath>
+              <radialGradient id="cdWellSec" cx="50%" cy="46%" r="60%">
+                <stop offset="0%" stop-color="#871818" />
+                <stop offset="68%" stop-color="#5a0a0a" />
+                <stop offset="100%" stop-color="#300404" />
+              </radialGradient>
+            </defs>
+            <path d="M6,258 L6,88 Q6,14 100,8 Q194,14 194,88 L194,258 Z" fill="#CA482D" />
+            <rect x="6" y="6" width="188" height="106" fill="#1F63B6" clip-path="url(#cdClipSec)" />
+            <path d="M13,251 L13,90 Q13,22 100,16 Q187,22 187,90 L187,251 Z" fill="none" stroke="#FFF4D2" stroke-width="1.4" stroke-opacity="0.72" />
+            <path d="M27,98 C30,66 64,41 100,41 C136,41 170,66 173,98" fill="none" stroke="#FFF4D2" stroke-width="2" stroke-dasharray="1.5 6" stroke-linecap="round" opacity="0.88" />
+            <line x1="21" y1="118" x2="21" y2="202" stroke="#FFF4D2" stroke-width="2.2" stroke-dasharray="1 8" stroke-linecap="round" opacity="0.85" />
+            <line x1="179" y1="118" x2="179" y2="202" stroke="#FFF4D2" stroke-width="2.2" stroke-dasharray="1 8" stroke-linecap="round" opacity="0.85" />
+            <path d="M31,202 L31,105 C31,95 40,92 43,88 C42,76 55,70 63,72 C66,60 80,56 88,61 C91,51 100,47 100,45 C100,47 109,51 112,61 C120,56 134,60 137,72 C145,70 158,76 157,88 C160,92 169,95 169,105 L169,202 Z" fill="url(#cdWellSec)" stroke="#FFF4D2" stroke-width="2.6" />
+            <!-- Golden Yellow Crown Lotus -->
+            <g transform="translate(100,36)">
+              <path d="M-11,5 Q-14,-4 -6,-7 Q-3,-1 0,6 Z" fill="#E39B1D" />
+              <path d="M11,5 Q14,-4 6,-7 Q3,-1 0,6 Z" fill="#E39B1D" />
+              <path d="M-6,4 Q-6,-9 0,-14 Q6,-9 6,4 Z" fill="#F9DB68" />
+              <path d="M-13,6 Q0,11 13,6" fill="none" stroke="#FFF4D2" stroke-width="1.2" opacity="0.9" />
+            </g>
+            <rect x="20" y="212" width="160" height="32" fill="none" stroke="#FFF4D2" stroke-width="1.2" stroke-opacity="0.72" />
+            <rect x="29" y="225" width="5" height="5" fill="none" stroke="#FFF4D2" stroke-width="1.3" transform="rotate(45 31.5 227.5)" opacity="0.9" />
+            <rect x="166" y="225" width="5" height="5" fill="none" stroke="#FFF4D2" stroke-width="1.3" transform="rotate(45 168.5 227.5)" opacity="0.9" />
+            <text x="100" y="233" text-anchor="middle" fill="#FFF7E2" font-family="Cinzel, Georgia, serif" font-size="13.5" font-weight="600" letter-spacing="1.6">SECONDS</text>
+          </svg>
+          <span class="cd-arch__num display-font" id="cdSeconds">00</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================
+         SECTION 5: INTERACTIVE GOLD FOIL SCRATCH CARD
+         ======================================================= -->
+    <section id="saveTheDate" class="section scratch-section reveal-on-scroll">
+      <div class="scratch-card-wrap">
+        <h3 class="scratch-card__title display-font">SAVE THE DATE</h3>
+        <p class="scratch-card__subtitle">Scratch the card below to reveal it</p>
+
+        <div class="scratch-stage" id="scratchStage">
+          <div class="scratch-reveal" aria-live="polite">
+            <p class="scratch-reveal__headline">We're Getting Married!</p>
+            <p class="scratch-reveal__date display-font">11 February 2027</p>
+            <p class="scratch-reveal__time">Pheras at 8:12 PM</p>
+            <p class="scratch-reveal__note">Kino Cottage, JP Road, Mumbai</p>
+          </div>
+
+          <canvas id="scratchCanvas" class="scratch-canvas" aria-label="Scratch off gold foil to reveal wedding date"></canvas>
+          <canvas id="confettiCanvas" class="confetti-canvas" aria-hidden="true"></canvas>
+
+          <div class="scratch-pill-hint" id="scratchHint">
+            <span aria-hidden="true">✨</span> Scratch to reveal our date
+          </div>
+          <button type="button" class="scratch-reset-btn" id="scratchResetBtn">Reset</button>
+        </div>
+
+        <a
+          href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Darshan+%26+Vidhi+Wedding&dates=20270211T144200Z/20270211T174200Z&location=Kino+Cottage,+JP+Road,+Mumbai"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="calendar-link"
+        >
+          Add to Google Calendar →
+        </a>
+      </div>
+    </section>
+
+    <!-- =======================================================
+         SECTION 6: THE ROYAL COUPLE (Side-by-Side Jharokha Frames)
+         ======================================================= -->
+    <section id="couple" class="section couple-section reveal-on-scroll">
+      <p class="section-script script-font">With the blessings of our elders</p>
+      <h2 class="section-heading display-font">THE ROYAL COUPLE</h2>
+      <div class="ornament-divider" aria-hidden="true">
+        <span class="ornament-divider__line"></span>
+        <span class="ornament-divider__gem"></span>
+        <span class="ornament-divider__line"></span>
+      </div>
+
+      <div class="couple-grid">
+        <!-- Groom: Orange Top + Yellow Bottom Jharokha -->
+        <article class="couple-item shutter-trigger">
+          <div class="jharokha jharokha--groom">
+            <div class="jharokha__chrome" aria-hidden="true">
+              <span class="jharokha__lotus jharokha__lotus--l"></span>
+              <span class="jharokha__lotus jharokha__lotus--r"></span>
+              <span class="jharokha__dots jharokha__dots--l"></span>
+              <span class="jharokha__dots jharokha__dots--r"></span>
+            </div>
+            <div class="jharokha__arch">
+              <img
+                src="assets/groom-portrait.jpg"
+                alt="Darshan Thakkar — The Groom"
+                class="jharokha__portrait jharokha__portrait--groom"
+              />
+              <div class="jharokha__shutter jharokha__shutter--left jharokha__shutter--wood-orange"></div>
+              <div class="jharokha__shutter jharokha__shutter--right jharokha__shutter--wood-orange"></div>
+            </div>
+          </div>
+          <p class="couple-item__role script-font">The Groom</p>
+          <h3 class="couple-item__name display-font">DARSHAN THAKKAR</h3>
+          <p class="couple-item__parents">Son of Ghansyam bhai &amp; Anila ben</p>
+        </article>
+
+        <!-- Bride: Blue Top + Yellow Bottom Jharokha -->
+        <article class="couple-item shutter-trigger">
+          <div class="jharokha jharokha--bride">
+            <div class="jharokha__chrome" aria-hidden="true">
+              <span class="jharokha__lotus jharokha__lotus--l"></span>
+              <span class="jharokha__lotus jharokha__lotus--r"></span>
+              <span class="jharokha__dots jharokha__dots--l"></span>
+              <span class="jharokha__dots jharokha__dots--r"></span>
+            </div>
+            <div class="jharokha__arch">
+              <img
+                src="assets/bride-portrait.jpg"
+                alt="Vidhi Maheta — The Bride"
+                class="jharokha__portrait jharokha__portrait--bride"
+              />
+              <div class="jharokha__shutter jharokha__shutter--left jharokha__shutter--wood-blue"></div>
+              <div class="jharokha__shutter jharokha__shutter--right jharokha__shutter--wood-blue"></div>
+            </div>
+          </div>
+          <p class="couple-item__role script-font">The Bride</p>
+          <h3 class="couple-item__name display-font">VIDHI MAHETA</h3>
+          <p class="couple-item__parents">Daughter of Mukesh bhai &amp; Mamta ben</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- =======================================================
+         SECTION 7: OUR FAMILY (Editorial Two-Tab Switcher)
+         ======================================================= -->
+    <section id="family" class="section family-section reveal-on-scroll">
+      <p class="section-script script-font">With love and blessings</p>
+      <h2 class="section-heading display-font">OUR FAMILY</h2>
+      <div class="ornament-divider" aria-hidden="true">
+        <span class="ornament-divider__line"></span>
+        <span class="ornament-divider__gem"></span>
+        <span class="ornament-divider__line"></span>
+      </div>
+
+      <div class="family-tabs-wrap">
+        <div class="family-tabs" role="tablist" aria-label="Select family side">
+          <button
+            type="button"
+            class="family-tab family-tab--groom is-active"
+            role="tab"
+            id="tabGroomFamily"
+            aria-selected="true"
+            aria-controls="panelGroomFamily"
+            data-family="groom"
+          >
+            <span class="family-tab__title script-font">Groom's Family</span>
+            <span class="family-tab__sub">THAKKAR PARIVAR</span>
+          </button>
+
+          <span class="family-tabs__ornament" aria-hidden="true"></span>
+
+          <button
+            type="button"
+            class="family-tab family-tab--bride"
+            role="tab"
+            id="tabBrideFamily"
+            aria-selected="false"
+            aria-controls="panelBrideFamily"
+            data-family="bride"
+          >
+            <span class="family-tab__title script-font">Bride's Family</span>
+            <span class="family-tab__sub">MAHETA PARIVAR</span>
+          </button>
+
+          <span class="family-tabs__indicator" id="familyTabIndicator" aria-hidden="true"></span>
+        </div>
+      </div>
+
+      <!-- Groom's Family Panel (Thakkar) -->
+      <div
+        class="family-panel is-active"
+        id="panelGroomFamily"
+        role="tabpanel"
+        aria-labelledby="tabGroomFamily"
+        data-family-panel="groom"
+      >
+        <p class="family-panel__caption">Welcoming you with heartfelt warmth from the Thakkar family</p>
+        <div class="family-grid family-grid--two">
+          <article class="family-card family-shutter">
+            <div class="jharokha jharokha--family">
+              <div class="jharokha__chrome" aria-hidden="true">
+                <span class="jharokha__lotus jharokha__lotus--l"></span>
+                <span class="jharokha__lotus jharokha__lotus--r"></span>
+                <span class="jharokha__dots jharokha__dots--l"></span>
+                <span class="jharokha__dots jharokha__dots--r"></span>
+              </div>
+              <div class="jharokha__arch">
+                <img src="assets/family-groom-father.jpg" alt="Ghansyam bhai Thakkar" class="jharokha__portrait" />
+                <div class="jharokha__shutter jharokha__shutter--left jharokha__shutter--jaali"></div>
+                <div class="jharokha__shutter jharokha__shutter--right jharokha__shutter--jaali"></div>
+              </div>
+            </div>
+            <div class="ribbon-plaque">FATHER OF THE GROOM</div>
+            <p class="family-card__name display-font">GHANSYAM BHAI</p>
+          </article>
+
+          <article class="family-card family-shutter">
+            <div class="jharokha jharokha--family">
+              <div class="jharokha__chrome" aria-hidden="true">
+                <span class="jharokha__lotus jharokha__lotus--l"></span>
+                <span class="jharokha__lotus jharokha__lotus--r"></span>
+                <span class="jharokha__dots jharokha__dots--l"></span>
+                <span class="jharokha__dots jharokha__dots--r"></span>
+              </div>
+              <div class="jharokha__arch">
+                <img src="assets/family-groom-mother.jpg" alt="Anila ben Thakkar" class="jharokha__portrait" />
+                <div class="jharokha__shutter jharokha__shutter--left jharokha__shutter--jaali"></div>
+                <div class="jharokha__shutter jharokha__shutter--right jharokha__shutter--jaali"></div>
+              </div>
+            </div>
+            <div class="ribbon-plaque">MOTHER OF THE GROOM</div>
+            <p class="family-card__name display-font">ANILA BEN</p>
+          </article>
+        </div>
+      </div>
+
+      <!-- Bride's Family Panel (Maheta) -->
+      <div
+        class="family-panel"
+        id="panelBrideFamily"
+        role="tabpanel"
+        aria-labelledby="tabBrideFamily"
+        data-family-panel="bride"
+        hidden
+      >
+        <p class="family-panel__caption">With joyful blessings and love from the Maheta family</p>
+        <div class="family-grid family-grid--two">
+          <article class="family-card family-shutter">
+            <div class="jharokha jharokha--family">
+              <div class="jharokha__chrome" aria-hidden="true">
+                <span class="jharokha__lotus jharokha__lotus--l"></span>
+                <span class="jharokha__lotus jharokha__lotus--r"></span>
+                <span class="jharokha__dots jharokha__dots--l"></span>
+                <span class="jharokha__dots jharokha__dots--r"></span>
+              </div>
+              <div class="jharokha__arch">
+                <img
+                  src="assets/family-bride-father.jpg"
+                  alt="Mukesh bhai Maheta — Father of the Bride"
+                  class="jharokha__portrait jharokha__portrait--bride-father"
+                />
+                <div class="jharokha__shutter jharokha__shutter--left jharokha__shutter--jaali"></div>
+                <div class="jharokha__shutter jharokha__shutter--right jharokha__shutter--jaali"></div>
+              </div>
+            </div>
+            <div class="ribbon-plaque">FATHER OF THE BRIDE</div>
+            <p class="family-card__name display-font">MUKESH BHAI</p>
+          </article>
+
+          <article class="family-card family-shutter">
+            <div class="jharokha jharokha--family">
+              <div class="jharokha__chrome" aria-hidden="true">
+                <span class="jharokha__lotus jharokha__lotus--l"></span>
+                <span class="jharokha__lotus jharokha__lotus--r"></span>
+                <span class="jharokha__dots jharokha__dots--l"></span>
+                <span class="jharokha__dots jharokha__dots--r"></span>
+              </div>
+              <div class="jharokha__arch">
+                <img
+                  src="assets/family-bride-mother.jpg"
+                  alt="Mamta ben Maheta — Mother of the Bride"
+                  class="jharokha__portrait jharokha__portrait--bride-mother"
+                />
+                <div class="jharokha__shutter jharokha__shutter--left jharokha__shutter--jaali"></div>
+                <div class="jharokha__shutter jharokha__shutter--right jharokha__shutter--jaali"></div>
+              </div>
+            </div>
+            <div class="ribbon-plaque">MOTHER OF THE BRIDE</div>
+            <p class="family-card__name display-font">MAMTA BEN</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================
+         SECTION 8: WEDDING FESTIVITIES (3 Days, 5 Events from Reference)
+         ======================================================= -->
+    <section id="events" class="section festivities-section reveal-on-scroll">
+      <p class="section-script script-font">3 days of celebration</p>
+      <h2 class="section-heading display-font">WEDDING FESTIVITIES</h2>
+      <div class="ornament-divider" aria-hidden="true">
+        <span class="ornament-divider__line"></span>
+        <span class="ornament-divider__gem"></span>
+        <span class="ornament-divider__line"></span>
+      </div>
+
+      <div class="timeline" id="festivitiesTimeline">
+        <div class="timeline__track" aria-hidden="true">
+          <div class="timeline__line"></div>
+          <div class="timeline__palanquin-wrap" id="timelinePalanquin">
+            <img src="assets/palanquin.png" alt="Royal Palanquin" class="timeline__palanquin-img" />
+          </div>
+        </div>
+
+        <!-- Event 1: HALDI -->
+        <div class="timeline__row timeline__row--left scroll-unfurl-trigger">
+          <div class="timeline__node" aria-hidden="true"></div>
+          <div class="timeline__scroll-col">
+            <div class="royal-scroll">
+              <div class="royal-scroll__rod royal-scroll__rod--top">
+                <span class="rod-cap rod-cap--left"></span>
+                <span class="rod-cap rod-cap--right"></span>
+                <span class="tassel tassel--left"></span>
+                <span class="tassel tassel--right"></span>
+              </div>
+              <div class="royal-scroll__body">
+                <div class="royal-scroll__inner">
+                  <p class="royal-scroll__eyebrow">EVENT 1</p>
+                  <span class="royal-scroll__icon" aria-hidden="true">🌼</span>
+                  <h3 class="royal-scroll__title display-font">HALDI</h3>
+                  <p class="royal-scroll__tag script-font">Wear yellow</p>
+                  <span class="royal-scroll__mini-gem" aria-hidden="true"></span>
+                  <ul class="royal-scroll__meta">
+                    <li><span class="meta-ico">◔</span> Wednesday · 10 Feb 2027</li>
+                    <li><span class="meta-ico">◷</span> 7:00 PM</li>
+                    <li><span class="meta-ico">⌖</span> Kino Cottage, JP Road</li>
+                  </ul>
+                </div>
+              </div>
+              <div class="royal-scroll__rod royal-scroll__rod--bottom">
+                <span class="rod-cap rod-cap--left"></span>
+                <span class="rod-cap rod-cap--right"></span>
+                <span class="bottom-finial"></span>
+              </div>
+            </div>
+          </div>
+          <div class="timeline__date-col">
+            <p class="timeline__date script-font">10 Feb 2027</p>
+          </div>
+        </div>
+
+        <!-- Event 2: MEHENDI -->
+        <div class="timeline__row timeline__row--right scroll-unfurl-trigger">
+          <div class="timeline__node" aria-hidden="true"></div>
+          <div class="timeline__date-col">
+            <p class="timeline__date script-font">10 Feb 2027</p>
+          </div>
+          <div class="timeline__scroll-col">
+            <div class="royal-scroll">
+              <div class="royal-scroll__rod royal-scroll__rod--top">
+                <span class="rod-cap rod-cap--left"></span>
+                <span class="rod-cap rod-cap--right"></span>
+                <span class="tassel tassel--left"></span>
+                <span class="tassel tassel--right"></span>
+              </div>
+              <div class="royal-scroll__body">
+                <div class="royal-scroll__inner">
+                  <p class="royal-scroll__eyebrow">EVENT 2</p>
+                  <span class="royal-scroll__icon" aria-hidden="true">🤲</span>
+                  <h3 class="royal-scroll__title display-font">MEHENDI</h3>
+                  <p class="royal-scroll__tag script-font">Wear green</p>
+                  <span class="royal-scroll__mini-gem" aria-hidden="true"></span>
+                  <ul class="royal-scroll__meta">
+                    <li><span class="meta-ico">◔</span> Wednesday · 10 Feb 2027</li>
+                    <li><span class="meta-ico">◷</span> 8:00 PM</li>
+                    <li><span class="meta-ico">⌖</span> Kino Cottage, JP Road</li>
+                  </ul>
+                </div>
+              </div>
+              <div class="royal-scroll__rod royal-scroll__rod--bottom">
+                <span class="rod-cap rod-cap--left"></span>
+                <span class="rod-cap rod-cap--right"></span>
+                <span class="bottom-finial"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Event 3: SANGEET -->
+        <div class="timeline__row timeline__row--left scroll-unfurl-trigger">
+          <div class="timeline__node" aria-hidden="true"></div>
+          <div class="timeline__scroll-col">
+            <div class="royal-scroll">
+              <div class="royal-scroll__rod royal-scroll__rod--top">
+                <span class="rod-cap rod-cap--left"></span>
+                <span class="rod-cap rod-cap--right"></span>
+                <span class="tassel tassel--left"></span>
+                <span class="tassel tassel--right"></span>
+              </div>
+              <div class="royal-scroll__body">
+                <div class="royal-scroll__inner">
+                  <p class="royal-scroll__eyebrow">EVENT 3</p>
+                  <span class="royal-scroll__icon" aria-hidden="true">💃</span>
+                  <h3 class="royal-scroll__title display-font">SANGEET</h3>
+                  <p class="royal-scroll__tag script-font">Indo-western</p>
+                  <span class="royal-scroll__mini-gem" aria-hidden="true"></span>
+                  <ul class="royal-scroll__meta">
+                    <li><span class="meta-ico">◔</span> Wednesday · 10 Feb 2027</li>
+                    <li><span class="meta-ico">◷</span> 9:00 PM</li>
+                    <li><span class="meta-ico">⌖</span> Kino Cottage, JP Road</li>
+                  </ul>
+                </div>
+              </div>
+              <div class="royal-scroll__rod royal-scroll__rod--bottom">
+                <span class="rod-cap rod-cap--left"></span>
+                <span class="rod-cap rod-cap--right"></span>
+                <span class="bottom-finial"></span>
+              </div>
+            </div>
+          </div>
+          <div class="timeline__date-col">
+            <p class="timeline__date script-font">10 Feb 2027</p>
+          </div>
+        </div>
+
+        <!-- Event 4: BARAAT & PHERAS -->
+        <div class="timeline__row timeline__row--right scroll-unfurl-trigger">
+          <div class="timeline__node" aria-hidden="true"></div>
+          <div class="timeline__date-col">
+            <p class="timeline__date script-font">11 Feb 2027</p>
+          </div>
+          <div class="timeline__scroll-col">
+            <div class="royal-scroll">
+              <div class="royal-scroll__rod royal-scroll__rod--top">
+                <span class="rod-cap rod-cap--left"></span>
+                <span class="rod-cap rod-cap--right"></span>
+                <span class="tassel tassel--left"></span>
+                <span class="tassel tassel--right"></span>
+              </div>
+              <div class="royal-scroll__body">
+                <div class="royal-scroll__inner">
+                  <p class="royal-scroll__eyebrow">EVENT 4</p>
+                  <span class="royal-scroll__icon" aria-hidden="true">🔥</span>
+                  <h3 class="royal-scroll__title display-font">BARAAT &amp; PHERAS</h3>
+                  <p class="royal-scroll__tag script-font">Festive attire</p>
+                  <span class="royal-scroll__mini-gem" aria-hidden="true"></span>
+                  <ul class="royal-scroll__meta">
+                    <li><span class="meta-ico">◔</span> Thursday · 11 Feb 2027</li>
+                    <li><span class="meta-ico">◷</span> Baraat 12:00 PM · Pheras 8:12 PM</li>
+                    <li><span class="meta-ico">⌖</span> Kino Cottage, JP Road</li>
+                  </ul>
+                </div>
+              </div>
+              <div class="royal-scroll__rod royal-scroll__rod--bottom">
+                <span class="rod-cap rod-cap--left"></span>
+                <span class="rod-cap rod-cap--right"></span>
+                <span class="bottom-finial"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Event 5: RECEPTION -->
+        <div class="timeline__row timeline__row--left scroll-unfurl-trigger">
+          <div class="timeline__node" aria-hidden="true"></div>
+          <div class="timeline__scroll-col">
+            <div class="royal-scroll">
+              <div class="royal-scroll__rod royal-scroll__rod--top">
+                <span class="rod-cap rod-cap--left"></span>
+                <span class="rod-cap rod-cap--right"></span>
+                <span class="tassel tassel--left"></span>
+                <span class="tassel tassel--right"></span>
+              </div>
+              <div class="royal-scroll__body">
+                <div class="royal-scroll__inner">
+                  <p class="royal-scroll__eyebrow">EVENT 5</p>
+                  <span class="royal-scroll__icon" aria-hidden="true">✨</span>
+                  <h3 class="royal-scroll__title display-font">RECEPTION</h3>
+                  <p class="royal-scroll__tag script-font">Dinner &amp; dancing</p>
+                  <span class="royal-scroll__mini-gem" aria-hidden="true"></span>
+                  <ul class="royal-scroll__meta">
+                    <li><span class="meta-ico">◔</span> Friday · 12 Feb 2027</li>
+                    <li><span class="meta-ico">◷</span> 8:00 PM onwards</li>
+                    <li><span class="meta-ico">⌖</span> Kino Cottage, JP Road, Mumbai</li>
+                  </ul>
+                </div>
+              </div>
+              <div class="royal-scroll__rod royal-scroll__rod--bottom">
+                <span class="rod-cap rod-cap--left"></span>
+                <span class="rod-cap rod-cap--right"></span>
+                <span class="bottom-finial"></span>
+              </div>
+            </div>
+          </div>
+          <div class="timeline__date-col">
+            <p class="timeline__date script-font">12 Feb 2027</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================
+         SECTION 9: OUR STORY (Replaces Royal Gallery, Same Jeweled Gold 3D Coverflow)
+         ======================================================= -->
+    <section id="story" class="section story-section reveal-on-scroll">
+      <p class="section-script script-font">A glimpse of us</p>
+      <h2 class="section-heading display-font">OUR STORY</h2>
+      <div class="ornament-divider" aria-hidden="true">
+        <span class="ornament-divider__line"></span>
+        <span class="ornament-divider__gem"></span>
+        <span class="ornament-divider__line"></span>
+      </div>
+
+      <div class="coverflow" id="coverflow">
+        <div class="coverflow__stage" id="coverflowStage" aria-live="polite">
+          <!-- Populated dynamically with Darshan & Vidhi pre-wedding photos & captions -->
+        </div>
+
+        <div class="coverflow__caption-wrap">
+          <div class="ribbon-plaque ribbon-plaque--large" id="coverflowCaption">
+            <span class="script-font">Written in sandstone and gold</span>
+          </div>
+        </div>
+
+        <div class="coverflow__controls">
+          <button type="button" class="circle-nav-btn" id="galleryPrev" aria-label="Previous story photo">
+            ‹
+          </button>
+          <div class="coverflow__thumbs" id="coverflowThumbs" role="tablist" aria-label="Our Story thumbnails"></div>
+          <button type="button" class="circle-nav-btn" id="galleryNext" aria-label="Next story photo">
+            ›
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================
+         SECTION 10: THE VENUE (Deep Maroon Gold-Bordered Card)
+         ======================================================= -->
+    <section id="venue" class="section venue-section reveal-on-scroll">
+      <p class="section-script script-font">Where hearts unite</p>
+      <h2 class="section-heading display-font">THE VENUE</h2>
+      <div class="ornament-divider" aria-hidden="true">
+        <span class="ornament-divider__line"></span>
+        <span class="ornament-divider__gem"></span>
+        <span class="ornament-divider__line"></span>
+      </div>
+
+      <div class="maroon-card venue-card">
+        <div class="venue-card__details">
+          <h3 class="venue-card__name display-font">Kino Cottage</h3>
+
+          <div class="venue-info-row">
+            <span class="gold-icon-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6">
+                <path d="M12 21s-7-5.7-7-11a7 7 0 1 1 14 0c0 5.3-7 11-7 11Z" />
+                <circle cx="12" cy="10" r="2.5" />
+              </svg>
+            </span>
+            <div>
+              <p class="venue-info-row__label">ADDRESS</p>
+              <p class="venue-info-row__value">JP Road, Mumbai</p>
+            </div>
+          </div>
+
+          <div class="venue-info-row">
+            <span class="gold-icon-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6">
+                <rect x="3" y="5" width="18" height="16" rx="2" />
+                <path d="M16 3v4M8 3v4M3 10h18" />
+              </svg>
+            </span>
+            <div>
+              <p class="venue-info-row__label">DATE</p>
+              <p class="venue-info-row__value">Thursday, 11 February 2027</p>
+            </div>
+          </div>
+
+          <div class="venue-info-row">
+            <span class="gold-icon-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6">
+                <circle cx="12" cy="12" r="9" />
+                <path d="M12 7v5l3 2" />
+              </svg>
+            </span>
+            <div>
+              <p class="venue-info-row__label">TIME</p>
+              <p class="venue-info-row__value">Baraat 12:00 PM · Pheras 8:12 PM</p>
+            </div>
+          </div>
+
+          <a
+            href="https://maps.app.goo.gl/ney1oBfWQXaB5etL7"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="gold-pill-btn venue-card__btn"
+          >
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path d="M12 21s-7-5.7-7-11a7 7 0 1 1 14 0c0 5.3-7 11-7 11Z" />
+              <circle cx="12" cy="10" r="2.2" />
+            </svg>
+            GET DIRECTIONS
+          </a>
+        </div>
+
+        <div class="venue-card__map">
+          <a
+            href="https://maps.app.goo.gl/ney1oBfWQXaB5etL7"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="map-preview-frame"
+            aria-label="Open Kino Cottage, JP Road, Mumbai in Google Maps"
+          >
+            <img src="assets/venue-map.svg" alt="Stylized map preview of Kino Cottage, JP Road, Mumbai" />
+            <span class="map-preview-badge">Open in Google Maps ›</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================
+         SECTION 11: RSVP & WISHES WALL
+         ======================================================= -->
+    <section id="rsvp" class="section rsvp-section reveal-on-scroll">
+      <div class="maroon-card rsvp-card">
+        <div class="rsvp-toggle" role="radiogroup" aria-label="Attendance response">
+          <button
+            type="button"
+            class="rsvp-toggle__btn is-active"
+            data-status="accept"
+            aria-checked="true"
+            role="radio"
+          >
+            <span class="rsvp-toggle__icon" aria-hidden="true">♥</span>
+            <span class="display-font">JOYFULLY ACCEPT</span>
+            <small>We'll be there</small>
+          </button>
+          <button
+            type="button"
+            class="rsvp-toggle__btn"
+            data-status="decline"
+            aria-checked="false"
+            role="radio"
+          >
+            <span class="rsvp-toggle__icon" aria-hidden="true">✉</span>
+            <span class="display-font">REGRETFULLY DECLINE</span>
+            <small>Sending blessings</small>
+          </button>
+        </div>
+
+        <form id="rsvpForm" class="rsvp-form" novalidate>
+          <div class="rsvp-form__row">
+            <label class="rsvp-field">
+              <span class="rsvp-field__label">YOUR FULL NAME *</span>
+              <input type="text" id="rsvpName" placeholder="e.g. Aarav &amp; Meera Shah" required />
+            </label>
+            <label class="rsvp-field" id="guestsFieldWrap">
+              <span class="rsvp-field__label">NUMBER OF GUESTS</span>
+              <div class="guest-stepper">
+                <button type="button" id="guestMinus" aria-label="Decrease guest count">−</button>
+                <span id="guestCountDisplay">2</span>
+                <button type="button" id="guestPlus" aria-label="Increase guest count">+</button>
+              </div>
+            </label>
+          </div>
+
+          <label class="rsvp-field">
+            <span class="rsvp-field__label">MESSAGE OR NOTE (OPTIONAL)</span>
+            <textarea
+              id="rsvpNote"
+              rows="3"
+              placeholder="Share dietary preferences or warm wishes for Darshan &amp; Vidhi..."
+            ></textarea>
+          </label>
+
+          <button type="submit" class="gold-pill-btn rsvp-form__submit">
+            <span aria-hidden="true">➤</span> SEND RSVP
+          </button>
+        </form>
+
+        <div id="rsvpFeedback" class="rsvp-feedback" role="status" aria-live="polite" hidden></div>
+      </div>
+
+      <!-- WISHES WALL -->
+      <div class="wishes-card">
+        <h3 class="wishes-card__title display-font">WISHES WALL</h3>
+        <p class="wishes-card__subtitle">Blessings &amp; warm notes from loved ones</p>
+
+        <div class="wishes-grid" id="wishesGrid"></div>
+
+        <button type="button" class="maroon-pill-btn" id="toggleWishFormBtn">
+          Leave a Wish
+        </button>
+
+        <form id="wishForm" class="wish-form" hidden>
+          <div class="wish-form__inputs">
+            <input type="text" id="wishAuthor" placeholder="Your name" required maxlength="60" />
+            <textarea
+              id="wishMessage"
+              rows="3"
+              placeholder="Write your blessing for Darshan &amp; Vidhi..."
+              required
+              maxlength="280"
+            ></textarea>
+          </div>
+          <div class="wish-form__actions">
+            <button type="button" class="text-cancel-btn" id="cancelWishBtn">Cancel</button>
+            <button type="submit" class="maroon-pill-btn maroon-pill-btn--inline">Post Blessing</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- =======================================================
+         SECTION 12: CLOSING & RAJASTHANI DESERT VILLAGE FOOTER
+         ======================================================= -->
+    <footer class="site-footer reveal-on-scroll">
+      <div class="footer-closing">
+        <div class="center-mandala center-mandala--footer" aria-hidden="true">
+          <img src="assets/mandala-blue.png" alt="" />
+        </div>
+        <p class="footer-closing__script script-font">We can't wait to celebrate with you</p>
+        <h2 class="footer-closing__couple display-font">DARSHAN &amp; VIDHI</h2>
+        <p class="footer-closing__date">THURSDAY, 11 FEBRUARY 2027 · MUMBAI</p>
+        <p class="footer-closing__hashtag script-font">With love, the Thakkar &amp; Maheta families</p>
+      </div>
+
+      <div class="desert-footer-panorama">
+        <img
+          src="assets/desert-footer.jpg"
+          alt="Illustrated Rajasthani desert village with thatched huts, flowering trees, distant camel caravan, and decorated royal camel"
+          class="desert-footer-img"
+        />
+      </div>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
